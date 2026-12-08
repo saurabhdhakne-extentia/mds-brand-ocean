@@ -1,0 +1,49 @@
+.page {
+  display: grid;
+  gap: var(--spacing-layout-space-layout-md);
+  max-width: var(--frame-width);
+  margin: 0 auto;
+  padding: var(--spacing-layout-space-layout-md) var(--spacing-layout-space-layout-sm);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-gap-space-gap-md);
+}
+
+.brand {
+  color: var(--text-primary-default);
+  font-weight: var(--fonts-inter-weight-semi-bold);
+}
+
+.hero {
+  display: grid;
+  gap: var(--spacing-gap-space-gap-md);
+  padding: var(--spacing-layout-space-layout-sm);
+  border: var(--border-width-25) solid var(--border-color);
+  border-radius: var(--border-radius-200);
+  background: var(--surface-default);
+}
+
+.title {
+  margin: 0;
+  color: var(--text-default-heading);
+  font-size: var(--font-heading-h1-text-size);
+  line-height: var(--font-heading-h1-line-height);
+  font-weight: var(--fonts-inter-weight-bold);
+}
+
+.lead {
+  margin: 0;
+  color: var(--text-default-caption);
+  font-size: var(--font-copy-body-lg-text-size);
+  line-height: var(--font-copy-body-lg-line-height);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-gap-space-gap-sm);
+}

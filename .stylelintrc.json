@@ -1,0 +1,12 @@
+{
+  "$comment": "Style only with design-system token variables: no hex, named or functional colours and no raw lengths. Every var() must be a real token (test/token-usage.test.ts).",
+  "rules": {
+    "color-no-hex": true,
+    "color-named": "never",
+    "function-disallowed-list": ["rgb", "rgba", "hsl", "hsla", "hwb", "lab", "lch", "oklab", "oklch", "color", "color-mix"],
+    "unit-disallowed-list": ["px", "rem", "em", "pt", "pc", "cm", "mm", "in", "q", "ch", "ex"],
+    "declaration-property-value-disallowed-list": {
+      "/^(font-weight|line-height|font-size|font-family|letter-spacing)$/": ["/^(?!var\\().*/"]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# Opens one PR whenever the MDS design system publishes a new version.
+version: 2
+registries:
+  github-packages:
+    type: npm-registry
+    url: https://npm.pkg.github.com
+    token: ${{secrets.PACKAGES_READ_TOKEN}}
+updates:
+  - package-ecosystem: npm
+    directory: /
+    registries:
+      - github-packages
+    schedule:
+      interval: daily
+    allow:
+      - dependency-name: '@saurabhdhakne-extentia/*'
+    groups:
+      design-system:
+        patterns:
+          - '@saurabhdhakne-extentia/*'
+    commit-message:
+      prefix: 'chore(design-system)'
